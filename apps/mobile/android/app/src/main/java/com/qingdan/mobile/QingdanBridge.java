@@ -26,7 +26,7 @@ public final class QingdanBridge {
 
     @JavascriptInterface
     public void testReminder() {
-        NotificationHelper.show(activity, 900001, "清单提醒测试", "手机通知和横幅提醒工作正常");
+        NotificationHelper.showTaskReminder(activity, 900001, "测试待办事项");
     }
 
     @JavascriptInterface

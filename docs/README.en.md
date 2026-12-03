@@ -4,7 +4,7 @@ Qingdan is a local-first personal task and schedule manager for Web, Windows, An
 
 Tasks can carry priorities, due nodes, notes, and single or interval reminders. Native Windows and Android layers provide system reminders, reboot recovery, application updates, and an interactive Android home-screen widget. Data is stored locally first; optional cross-device sync connects to a Supabase project controlled by the user.
 
-The current version is `0.13.0 Beta`. See the [Chinese README](../README.md) for complete installation, self-hosting, development, privacy, and release instructions.
+The current version is `0.13.1 Beta`. See the [Chinese README](../README.md) for complete installation, self-hosting, development, privacy, and release instructions.
 
 [Download the latest release](https://github.com/mmcc65/qingdan/releases/latest) · [Architecture](ARCHITECTURE.md) · [Report an issue](https://github.com/mmcc65/qingdan/issues)
 

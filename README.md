@@ -10,7 +10,7 @@
 
 所有操作会先保存在本机，离线也能使用。需要跨设备时，可以连接自己的 Supabase 项目同步数据，不依赖作者托管的任务数据库。
 
-当前版本：`0.13.0 Beta`
+当前版本：`0.13.1 Beta`
 
 [下载 Windows 版](https://github.com/mmcc65/qingdan/releases/latest/download/Qingdan-desktop-release.zip) · [下载 Android/HarmonyOS 版](https://github.com/mmcc65/qingdan/releases/latest/download/Qingdan-mobile-release.apk) · [查看最新版说明](https://github.com/mmcc65/qingdan/releases/latest) · [反馈问题](https://github.com/mmcc65/qingdan/issues)
 
@@ -29,6 +29,12 @@
 | 找回和整理记录 | 全局搜索任务、日程、项目和备注；完成、取消、跳过记录可查看、恢复或永久删除 |
 | 在多台设备间使用 | 本地优先、离线可编辑；可选连接自己的 Supabase，通过账户同步并使用 RLS 隔离数据 |
 | 持续获得新版 | Windows 和 Android/HarmonyOS 均支持应用内检查更新，安装包附带 SHA-256 更新清单 |
+
+## 0.13.1 更新
+
+- Android 明确声明为效率办公类应用，通知渠道明确为「待办与日程提醒」。
+- 待办、重复任务、日程和测试提醒统一使用待办通知发送入口，标题包含「待办提醒」和具体事项，保留 `CATEGORY_REMINDER`。
+- 本次发布是通知分类适配调整；鸿蒙 7 经卓易通后的实际分类与耳机播报效果尚需真机验证。
 
 ## 0.13.0 更新
 

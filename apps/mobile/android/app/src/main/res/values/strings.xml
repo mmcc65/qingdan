@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">清单</string>
+    <string name="app_description">个人待办、重复任务和日程提醒工具</string>
     <string name="widget_description">在桌面查看待办任务</string>
 </resources>

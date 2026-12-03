@@ -25,7 +25,7 @@ Compress-Archive -Path (Join-Path $staging '*') -DestinationPath $archive -Compr
 $hash = (Get-FileHash -LiteralPath $archive -Algorithm SHA256).Hash.ToLower()
 $projectText = Get-Content -LiteralPath $project -Raw
 $version = [regex]::Match($projectText, '<Version>([^<]+)</Version>').Groups[1].Value
-$notes = [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String('5paw5aKe5pel562P77ya5Zyo5pel56iL55qE5oC76KeI5LiO6KGM56iL5LmL6Ze077yM5oyJ5pel5pyf6K6w5b2V5pW05aSp6K6h5YiS5ZKM5aSH5rOo77yb5pSv5oyB57yW6L6R44CB5Yig6Zmk44CB5YWo5bGA5pCc57Si5Y+K546w5pyJ5pWw5o2u5ZCM5q2l44CC'))
+$notes = [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String('6LCD5pW05omL5py65b6F5Yqe6YCa55+l77ya5piO56Gu5pWI546H5Yqe5YWs5bqU55So57G75Yir77yM57uf5LiA5LqL6aG55o+Q6YaS6YCa55+l5YWl5Y+j77yM5qCH6aKY5pi+56S65b6F5Yqe5o+Q6YaS5LiO5YW35L2T5LqL6aG544CC6bi/6JKZN+e7j+WNk+aYk+mAmuWQjueahOWIhuexu+WPiuiAs+acuuaSreaKpeaViOaenOWwmuW+heWunua1i+OAgg=='))
 $manifest = [ordered]@{
     version = $version
     packageUrl = 'Qingdan-desktop-release.zip'

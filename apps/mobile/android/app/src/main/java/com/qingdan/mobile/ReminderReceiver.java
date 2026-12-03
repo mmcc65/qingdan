@@ -11,7 +11,7 @@ public final class ReminderReceiver extends BroadcastReceiver {
         String name = intent.getStringExtra("name");
         long occurrenceAt = intent.getLongExtra("occurrenceAt", System.currentTimeMillis());
         StateStore.markDelivered(context, id, occurrenceAt);
-        NotificationHelper.show(context, id, "清单提醒", name == null ? "有任务需要处理" : name);
+        NotificationHelper.showTaskReminder(context, id, name);
 
         if (intent.getBooleanExtra("repeatSchedule", false)) {
             String taskId = intent.getStringExtra("repeatTaskId");
